@@ -1,0 +1,10 @@
+{
+  "Name": "Event Name Notifications",
+  "Author": "SomebodyUnown",
+  "Version": "1.0.0",
+  "Description": "Shows the name of triggered events on top left corner.",
+  "UniqueID": "SomebodyUnown.EventNameNotifs",
+  "EntryDll": "EventNameNotifs.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": []
+}
